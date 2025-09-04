@@ -113,7 +113,7 @@ document.getElementById('signupForm').addEventListener('submit', function(e) {
         return
     }
     if(!validatePassword(password)){
-        alert(`Passwordni tugri kiriting`);
+        alert(`Parolni tugri kiriting`);
         return
 
     }
